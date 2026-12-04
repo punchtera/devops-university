@@ -13,3 +13,8 @@ Three lines per session: **built** / **broke** / **question**. Plus one "why thi
 - **Built:** I updated the .envrc variables, installing the direnv tool and i succesfully logged in into aws using awscli
 - **Broke:** the spend limit requires a paid plan, so i used a budget instead
 - **Question:** what do projects and the Builder ID replace from the old root-user and IAM setup?
+
+## 2026-12-04 — Day 3 (104 min)
+- **Built:** Cloud Practitioner Essentials: cloud concepts, Regions, AZs, shared responsibility model
+- **Broke:** Cost Explorer isn't available in the new experience; I use settings.aws.com → Billing instead
+- **Question:** in the shared responsibility model, which security tasks are mine vs. AWS's
