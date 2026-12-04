@@ -28,7 +28,7 @@ The project lives in **us-east-2 (Ohio)**. The repo's `.envrc` sets `AWS_PROFILE
 brew install awscli direnv
 echo 'eval "$(direnv hook zsh)"' >> ~/.zshrc && source ~/.zshrc
 aws configure set region us-east-2 --profile devops-lab   # creates the profile
-cd ~/code/personal-projects/devops-university && direnv allow
+cd ~/code/personal/devops-university && direnv allow
 aws login                      # uses the devops-lab profile from .envrc
 aws sts get-caller-identity    # should show account 357601815547
 ```
