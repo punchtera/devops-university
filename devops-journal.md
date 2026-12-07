@@ -18,3 +18,8 @@ Three lines per session: **built** / **broke** / **question**. Plus one "why thi
 - **Built:** Cloud Practitioner Essentials: cloud concepts, Regions, AZs, shared responsibility model
 - **Broke:** Cost Explorer isn't available in the new experience; I use settings.aws.com → Billing instead
 - **Question:** in the shared responsibility model, which security tasks are mine vs. AWS's
+
+## 2026-12-06 — Day 4 (1331 min)
+- **Built:** I runned trought the nodule of compute in the cloud
+- **Broke:** The concepts where a little bit confusing on the queues side, sns sqs
+- **Question:** What is multi tenancy in the context of amazon ec2 instances
