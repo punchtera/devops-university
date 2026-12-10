@@ -23,3 +23,8 @@ Three lines per session: **built** / **broke** / **question**. Plus one "why thi
 - **Built:** I runned trought the nodule of compute in the cloud
 - **Broke:** The concepts where a little bit confusing on the queues side, sns sqs
 - **Question:** What is multi tenancy in the context of amazon ec2 instances
+
+## 2026-12-09 — Day 5 (1819 min)
+- **Built:** I started the first activity on cloud guest deploying s3 buckets and static pages
+- **Broke:** The permissions where another section of this
+- **Question:** Is it possible to add restriction access to s3 buckets?
